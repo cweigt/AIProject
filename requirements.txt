@@ -1,0 +1,18 @@
+# Core data analysis / utilities
+pandas
+matplotlib
+
+# Machine learning (optional)
+#scikit-learn
+
+# Deep learning (optional, pick one if you want to go advanced)
+# tensorflow
+# torch
+
+# Backend integration (optional, only if you want API/Firebase)
+# firebase-admin
+# fastapi
+
+
+
+# pip install -r requirements.txt
